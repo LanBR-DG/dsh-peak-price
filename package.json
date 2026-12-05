@@ -1,0 +1,52 @@
+{
+  "name": "@lanbr-dg/dsh-peak-price",
+  "version": "1.0.0",
+  "description": "在 DSH 会话标题栏右上角显示 DeepSeek 高峰价 / 低谷价时段，并倒计时到下次切换。",
+  "license": "MIT",
+  "author": "LanBR-DG",
+  "homepage": "https://github.com/LanBR-DG/dsh-peak-price#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LanBR-DG/dsh-peak-price.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "pricing",
+    "off-peak",
+    "peak-hours",
+    "dsh"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/rules.test.mjs && node test/render.test.mjs",
+    "index": "node scripts/make-index.mjs"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-peak-price
+      name: '@lanbr-dg/dsh-peak-price'

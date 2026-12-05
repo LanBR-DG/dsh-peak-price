@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek price hours",
+    "description": "Shows whether the DeepSeek API is in peak or off-peak pricing right now, with a countdown to the next switch, in the Session header. Off-peak costs half the peak price. Rule: Beijing time Monday to Friday 09:00-12:00 and 14:00-18:00 are peak (Chinese statutory holidays excluded); everything else, including weekends and holidays, is off-peak. Holiday data covers 2026-2027; later dates fall back to the weekday rule."
+  }
+}
