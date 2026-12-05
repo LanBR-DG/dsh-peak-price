@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "LanBR-DG DSH plugins",
+    "zh": "LanBR-DG DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "@lanbr-dg/dsh-peak-price",
+      "title": {
+        "en": "DeepSeek price hours",
+        "zh": "DeepSeek 峰谷价"
+      },
+      "description": {
+        "en": "Shows whether DeepSeek API pricing is in the peak or off-peak window, with a countdown to the next switch, in the Session header. Pure local calculation; holiday data for 2026-2027.",
+        "zh": "在 DSH 会话标题栏右上角显示 DeepSeek 当前是高峰价还是低谷价（空闲 5 折），并倒计时到下次切换。纯本地判断，节假日数据覆盖 2026–2027。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlBlYWsgYW5kIG9mZi1wZWFrIHByaWNlIGJhZGdlIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxMSIgZmlsbD0iIzNiODJmNiIgZmlsbC1vcGFjaXR5PSIwLjE2Ii8+CiAgPHBhdGggZD0iTTE2IDVhMTEgMTEgMCAwIDAgMCAyMnoiIGZpbGw9IiNmNTllMGIiLz4KICA8cGF0aCBkPSJNMTYgNWExMSAxMSAwIDAgMSAwIDIyeiIgZmlsbD0iIzNiODJmNiIvPgogIDxjaXJjbGUgY3g9IjE2IiBjeT0iMTYiIHI9IjExIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS1vcGFjaXR5PSIwLjI4IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0xNiAxMC41djUuNWwzLjIgMi42IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "LanBR-DG",
+      "homepage": "https://github.com/LanBR-DG/dsh-peak-price#readme",
+      "repository": {
+        "url": "https://github.com/LanBR-DG/dsh-peak-price"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796483844,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/LanBR-DG/dsh-peak-price",
+            "commit": "987a72312d6ee813d42dd92571a7aa8979375801"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
